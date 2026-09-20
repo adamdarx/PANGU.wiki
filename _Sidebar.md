@@ -1,7 +1,7 @@
 ## PANGU documentation
 
 - [Home](Home)
-- [中文文档](zh-Home)
+- [首页](zh-Home)
 
 ### Getting started
 - [What is PANGU?](what-is-pangu)
